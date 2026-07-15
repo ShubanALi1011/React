@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 400px;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 20px;
+  line-height: 50px;
+  color: #646363;
+}
+
+#increment-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+#increment-btn:hover {
+  background: #1d4ed8;
+}
+
+.count-text,
+.result-text {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #222;
+}
+
+.count-text span,
+.result-text span {
+  font-weight: bold;
+  color: #2563eb;
+}
+
+#number-input {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#number-input:focus {
+  outline: none;
+  border-color: #2563eb;
+}

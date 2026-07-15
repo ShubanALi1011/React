@@ -1,0 +1,36 @@
+.form-container{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+}
+input{
+    width: 100%;
+    height: 35px;
+    border-radius: 10px;
+    border: 0.5px solid gray;
+    text-align: center;
+}
+input:focus {
+    border: 1px solid rgb(0, 100, 154);
+    outline: none;
+}
+.form-container > p{
+    font-size: 10px;
+    color: gray;
+}
+#para-head{
+    font-size: 13px;
+    letter-spacing: -0.15px;
+    color: rgb(6, 6, 81);
+    font-weight: bold;
+}
+#para-res{
+    font-size: 10px;
+    letter-spacing: -0.15px;
+    color: gray;
+    text-align: center;
+}

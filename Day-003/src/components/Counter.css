@@ -1,0 +1,41 @@
+.counter-container{
+    background: #ffffff;
+    box-shadow: 0px 10px 20px 2px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+.counter-container > p{
+    text-align: center;
+    color: gray;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 20px;
+}
+.buttons > button{
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 15px;
+}
+#click-button{
+    background-color: rgb(70, 70, 206);
+    color: white;
+}
+#click-button:hover{
+    background-color: rgb(21, 21, 202);
+}
+#reset-button{
+    background-color: rgb(168, 22, 22);
+    color: white;
+}
+#reset-button:hover{
+    background-color: red;
+}

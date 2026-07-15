@@ -1,0 +1,33 @@
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding-right: 10px;
+    background-color: rgb(69, 69, 193);
+    color: white;
+    font-family: inter;
+    font-weight: 500;
+    gap: 30px;
+    height: 50px;
+    align-items: center;
+    margin: 0;
+}
+
+li {
+    text-decoration: none;
+}
+
+/* This is the correct part */
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/* optional hover effect */
+a:hover {
+    color: yellow;
+    font-weight: 900;
+}
+.active-link{
+    color: rgb(0, 255, 0);
+}

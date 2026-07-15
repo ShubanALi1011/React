@@ -1,0 +1,7 @@
+#logout{
+    background-color: rgb(255, 0, 0);
+    color: white;
+}
+#logout:hover{
+    background-color: rgb(156, 22, 22);
+}

@@ -1,0 +1,16 @@
+.container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+}
+.btn{
+  height: 30px;
+  width: 100px;
+  border: none;
+  border-radius: 20px;
+}
